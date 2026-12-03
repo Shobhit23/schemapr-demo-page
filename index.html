@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SchemaPR — Multi-Repo SEO Schema Agent</title>
+  <meta name="description" content="Static target page for testing AI-driven JSON-LD schema auditing and automated multi-repo pull requests." />
+  <style>
+    :root {
+      --bg: #0b1120;
+      --card: #111827;
+      --border: #1f2937;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header, main, footer {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 1.5rem;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1rem;
+    }
+    .brand { font-weight: 700; font-size: 1.1rem; color: var(--accent); }
+    .hero { padding: 2.5rem 0 1.5rem; }
+    h1 { font-size: 2.2rem; line-height: 1.2; margin: 0 0 0.75rem; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-top: 1.25rem;
+    }
+    code, pre {
+      background: #030712;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.2rem 0.45rem;
+      font-size: 0.85rem;
+      color: #e2e8f0;
+    }
+    pre { padding: 1rem; overflow-x: auto; }
+    footer {
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 2rem;
+    }
+  </style>
+  <script id="page-jsonld" type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "SchemaPR — Multi-Repo SEO Schema Agent",
+    "description": "Static target page for testing AI-driven JSON-LD schema auditing and automated multi-repo pull requests."
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <nav aria-label="Breadcrumb">
+      <span class="brand">SchemaPR</span>
+      <span style="color:#9ca3af;font-size:0.9rem;">Home / Schema Audit Target</span>
+    </nav>
+    <section class="hero">
+      <h1>Automated JSON-LD Schema Audit &amp; Multi-Repo Pull Requests</h1>
+      <p style="color:#9ca3af;max-width:65ch;">
+        This static page is hosted on GitHub Pages so an AI agent can fetch the live URL,
+        inspect existing structured data, and generate pull requests across connected repositories.
+      </p>
+    </section>
+  </header>
+
+  <main>
+    <section class="card" id="how-it-works">
+      <h2>How the Agent Uses This Page</h2>
+      <ul>
+        <li><strong>Live URL Fetch:</strong> Your agent reads the live HTML, visible headings, and existing <code>application/ld+json</code> script block.</li>
+        <li><strong>Schema Gap Detection:</strong> Compares visible page entities and navigation against supported Schema.org / Google structured data types.</li>
+        <li><strong>Repo &amp; PR Generation:</strong> Maps required fields across backend/data and frontend/renderer repositories and opens pull requests.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="current-schema">
+      <h2>Current JSON-LD on This Page</h2>
+      <pre id="jsonld-preview">Loading schema...</pre>
+    </section>
+  </main>
+
+  <footer>
+    <p>Static test page for SchemaPR AI Agent workflow. Do not place secret tokens in client-side HTML.</p>
+  </footer>
+
+  <script>
+    const rawJsonLd = document.getElementById("page-jsonld")?.textContent || "{}";
+    document.getElementById("jsonld-preview").textContent = rawJsonLd.trim();
+  </script>
+</body>
+</html>
